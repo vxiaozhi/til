@@ -145,6 +145,15 @@
 - Aptakube 商业闭源
 - [headlamp](https://github.com/kubernetes-sigs/headlamp) 开源免费
 
+## 计算理论（Theory of Computation）、细胞自动机（Cellular Automata）
+
+- [生命游戏](https://share.google/aimode/qXPtT0pG3k6TQMmpS)
+- [可视化数学词典-李自然说](https://bunandbolt.com/zh/math/)
+  - [生命游戏]()
+  - [兰顿蚂蚁]()
+- [一种新科学](https://lichenbo.github.io/NKS/#chapter1) 斯蒂芬·沃尔夫拉姆的《一种新科学》直抵存在的原点：那套绝对本原的生成规则。它严谨地揭示，当这些规则在初始状态下被驱动，一条确定性的演化链条便必然展开。
+  - [交互演示：康威生命游戏](https://lichenbo.github.io/NKS/#intro-demo)
+
 ## 实用工具与资源
 
 - [开源项目集合](tools-and-resources/open-source-project-collection.md)
