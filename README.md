@@ -154,6 +154,12 @@
 - [一种新科学](https://lichenbo.github.io/NKS/#chapter1) 斯蒂芬·沃尔夫拉姆的《一种新科学》直抵存在的原点：那套绝对本原的生成规则。它严谨地揭示，当这些规则在初始状态下被驱动，一条确定性的演化链条便必然展开。
   - [交互演示：康威生命游戏](https://lichenbo.github.io/NKS/#intro-demo)
 
+## transformers
+
+- [Transformer 与注意力机制原理](https://github.com/datawhalechina/easy-vibe/blob/main/docs/zh-cn/appendix/8-artificial-intelligence/transformer-attention.md)
+- [第二章：Transformer 模型](https://transformers.run/c1/transformer/)
+- [基于transformers的自然语言处理(NLP)入门](https://github.com/datawhalechina/learn-nlp-with-transformers)
+  
 ## 实用工具与资源
 
 - [开源项目集合](tools-and-resources/open-source-project-collection.md)
