@@ -159,6 +159,8 @@
 - [Transformer 与注意力机制原理](https://github.com/datawhalechina/easy-vibe/blob/main/docs/zh-cn/appendix/8-artificial-intelligence/transformer-attention.md)
 - [第二章：Transformer 模型](https://transformers.run/c1/transformer/)
 - [基于transformers的自然语言处理(NLP)入门](https://github.com/datawhalechina/learn-nlp-with-transformers)
+- [[译][论文] Transformer paper | Attention Is All You Need（Google，2017）](https://arthurchiao.art/blog/attention-is-all-you-need-zh/)
+- [Transformer 论文中文翻译（Attention Is All You Need） Pdf版本](https://github.com/cnolka/transformer-paper-zh)
   
 ## 实用工具与资源
 
