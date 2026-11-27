@@ -71,6 +71,7 @@ Spec 编程本质是基于 [claude-code](https://github.com/anthropics/claude-co
 - [cc-connect](https://github.com/chenhg5/cc-connect)
 - [herdr](https://github.com/herdrdev/herdr)
 - [orca](https://github.com/stablyai/orca)
+- [t3code](https://github.com/pingdotgg/t3code)
 - [buzz](https://github.com/block/buzz)
 - [deepseek-ai/dsh-superagent-prototype](https://github.com/deepseek-ai/dsh-superagent-prototype) DeepSeek SuperAgent设计原型
 
