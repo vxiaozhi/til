@@ -161,6 +161,7 @@
 - [基于transformers的自然语言处理(NLP)入门](https://github.com/datawhalechina/learn-nlp-with-transformers)
 - [[译][论文] Transformer paper | Attention Is All You Need（Google，2017）](https://arthurchiao.art/blog/attention-is-all-you-need-zh/)
 - [Transformer 论文中文翻译（Attention Is All You Need） Pdf版本](https://github.com/cnolka/transformer-paper-zh)
+- [Transformer 小模型应用场景与开源小模型学习练手](llm/transformer_small_models_notes.md)
   
 ## 实用工具与资源
 
