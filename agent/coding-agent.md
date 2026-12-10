@@ -64,14 +64,23 @@ Spec 编程本质是基于 [claude-code](https://github.com/anthropics/claude-co
 - [entireio/cli](https://github.com/entireio/cli) Entire CLI 是一款精密的开发者工具，它与你的 git 工作流无缝集成，用于在编码过程中捕获和管理 AI agent 会话。它会为代码在仓库中的编写方式创建索引记录，使你能够了解代码变更背后的完整上下文——从最初的提示词到最终提交。
 
 ## 人与 Coding Agent 协作组成团队（搭建AI Native）
-- [vibe-kanban](https://github.com/BloopAI/vibe-kanban/)
+
+团队协作SDD：
 - [multica](https://github.com/multica-ai/multica)
+- [openspec](https://github.com/Fission-AI/OpenSpec)
+- [BMAD-METHOD](https://github.com/bmad-code-org/BMAD-METHOD)
+  
+
+Agent编排：
+- [orca](https://github.com/stablyai/orca)
+- [t3code](https://github.com/pingdotgg/t3code)
+- [herdr](https://github.com/herdrdev/herdr)
+
+其它：
+- [vibe-kanban](https://github.com/BloopAI/vibe-kanban/)
 - [hermes](https://github.com/NousResearch/hermes-agent)
 - [gastown](https://github.com/gastownhall/gastown)
 - [cc-connect](https://github.com/chenhg5/cc-connect)
-- [herdr](https://github.com/herdrdev/herdr)
-- [orca](https://github.com/stablyai/orca)
-- [t3code](https://github.com/pingdotgg/t3code)
 - [buzz](https://github.com/block/buzz)
 - [deepseek-ai/dsh-superagent-prototype](https://github.com/deepseek-ai/dsh-superagent-prototype) DeepSeek SuperAgent设计原型
 
