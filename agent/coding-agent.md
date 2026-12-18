@@ -70,6 +70,9 @@ Spec 编程本质是基于 [claude-code](https://github.com/anthropics/claude-co
 - [openspec](https://github.com/Fission-AI/OpenSpec)
 - [BMAD-METHOD](https://github.com/bmad-code-org/BMAD-METHOD)
   
+Leader拆解任务分发到多Woker执行：
+- [herdr-hybrid](https://github.com/wangfan1998-github/herdr-hybrid)
+- [awslabs/cli-agent-orchestrator](https://github.com/awslabs/cli-agent-orchestrator) CAO（读作 "kay-oh"）是一个轻量的本地编排器，位于你和常用 CLI 编程 Agent 之间。你不再只能一次运行一个 Agent，而是可以让 supervisor Agent 启动、发送消息并协调多个 worker Agent。每个 worker 都是真实的 CLI 工具（如 Claude Code、Kiro、Codex 等），运行在自己的 tmux 终端里。
 
 Agent编排：
 - [orca](https://github.com/stablyai/orca)
