@@ -57,7 +57,16 @@ Spec 编程本质是基于 [claude-code](https://github.com/anthropics/claude-co
 - [深入解析：Gemini CLI源码解析：Agent与上下文管理实现细节](https://www.cnblogs.com/yjbjingcha/p/19074738)
 - [深入AI Agent内核：Google gemini-cli 源码深度解构](https://zhuanlan.zhihu.com/p/1976305837011116648)
   
+## AI Gateway
 
+LLM网关：
+- [litellm]()
+- [bifrost]()
+
+聚合LLM用于Coding Agent：
+- [cc-switch]()
+- [yetone/magpie](https://github.com/yetone/magpie)  一天发布上百个版本，搭建harness的思路值得借鉴学习。
+- [CLIProxyAPI](https://github.com/router-for-me/CLIProxyAPI) 
 
 ## Coding Agent与 Git 集成
 
