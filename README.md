@@ -76,6 +76,7 @@
 - [Agent 上下文](agent/agent-context.md)
 - [Harness Engineering（驾驭工程）](harness-engineering/)
 - [agent-sandbox](agent-sandbox/)
+- [生成式 UI（Generative UI）主流开源框架](agent/generative-ui-frameworks-comparison.md)
 
 
 ## 智能体设计模式（Agentic Design Patterns）
