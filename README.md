@@ -26,6 +26,7 @@
 - [设计模式](development-practices/design-patterns.md)
 
 ## 协议与规范
+- [通用 Agent 指令文件规范](AGENT_SPECS/AGENTS_MD_SPEC.md)
 - [Json-RPC2.0](protocols-and-specifications/json-rpc2.md)
 - [http todo]()
 - [prorobuf todo]()
@@ -68,6 +69,7 @@
 - [AI Agent 是什么](agent/introduction-to-ai-agent.md)
 - [Agent 架构与生态](agent/agent-architecture-and-ecosystem.md)
 - [Agent Prompt的设计](agent/agent-prompt.md) 系统提示词的方法论和优秀案例
+- [通用 Agent 指令文件规范](AGENT_SPECS/AGENTS_MD_SPEC.md) 创建或修订项目 `AGENTS.md` 时引用
 - [Agent 记忆系统](agent/agent-memory.md)
 - [Agent 工具与函数调用](agent/agent-function-calling.md)
 - [交互协议: MCP (Model Context Protocol), A2A (Agent-to-Agent) 协议](agent/agent-protocol.md)
